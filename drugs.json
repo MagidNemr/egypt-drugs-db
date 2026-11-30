@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name_en": "Panadol Extra",
+    "name_ar": "بانادول اكسترا",
+    "active_ingredient": "Paracetamol 500mg + Caffeine 65mg",
+    "dosage_form": "أقراص (24 قرص)",
+    "price_egp": 58.0,
+    "category": "مسكن للآلام وخافض للحرارة",
+    "alternatives": ["Abimol Extra", "Adol Extra", "Paramol"]
+  },
+  {
+    "id": 2,
+    "name_en": "Augmentin 1g",
+    "name_ar": "أوجمنتين 1 جم",
+    "active_ingredient": "Amoxicillin 875mg + Clavulanic Acid 125mg",
+    "dosage_form": "أقراص (14 قرص)",
+    "price_egp": 135.0,
+    "category": "مضاد حيوي واسع المجال",
+    "alternatives": ["Hibiotic 1g", "Curam 1g", "Megamox 1g"]
+  },
+  {
+    "id": 3,
+    "name_en": "Congestal",
+    "name_ar": "كونجستال",
+    "active_ingredient": "Paracetamol + Chlorpheniramine + Pseudoephedrine",
+    "dosage_form": "أقراص (20 قرص)",
+    "price_egp": 46.0,
+    "category": "علاج نزلات البرد والإنفلونزا",
+    "alternatives": ["Comtrex", "123 (One Two Three)", "Flurest N"]
+  },
+  {
+    "id": 4,
+    "name_en": "Cataflam 50mg",
+    "name_ar": "كتافلام 50 مجم",
+    "active_ingredient": "Diclofenac Potassium 50mg",
+    "dosage_form": "أقراص (20 قرص)",
+    "price_egp": 62.0,
+    "category": "مسكن ومضاد للالتهابات",
+    "alternatives": ["Catafast", "Declophen", "Voltfast"]
+  }
+]
