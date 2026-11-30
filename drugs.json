@@ -1,42 +1,272 @@
 [
   {
-    "id": 1,
-    "name_en": "Panadol Extra",
-    "name_ar": "بانادول اكسترا",
-    "active_ingredient": "Paracetamol 500mg + Caffeine 65mg",
-    "dosage_form": "أقراص (24 قرص)",
-    "price_egp": 58.0,
-    "category": "مسكن للآلام وخافض للحرارة",
-    "alternatives": ["Abimol Extra", "Adol Extra", "Paramol"]
-  },
-  {
-    "id": 2,
-    "name_en": "Augmentin 1g",
-    "name_ar": "أوجمنتين 1 جم",
-    "active_ingredient": "Amoxicillin 875mg + Clavulanic Acid 125mg",
-    "dosage_form": "أقراص (14 قرص)",
-    "price_egp": 135.0,
-    "category": "مضاد حيوي واسع المجال",
-    "alternatives": ["Hibiotic 1g", "Curam 1g", "Megamox 1g"]
-  },
-  {
-    "id": 3,
     "name_en": "Congestal",
     "name_ar": "كونجستال",
     "active_ingredient": "Paracetamol + Chlorpheniramine + Pseudoephedrine",
-    "dosage_form": "أقراص (20 قرص)",
-    "price_egp": 46.0,
-    "category": "علاج نزلات البرد والإنفلونزا",
-    "alternatives": ["Comtrex", "123 (One Two Three)", "Flurest N"]
+    "dosage_form": "أقراص / شراب",
+    "category": "علاج البرد والإنفلونزا",
+    "price_egp": 46,
+    "alternatives": ["كومتركس", "فلورست", "وان تو ثري 123"]
   },
   {
-    "id": 4,
+    "name_en": "Panadol Extra",
+    "name_ar": "بنادول إكسترا",
+    "active_ingredient": "Paracetamol 500mg + Caffeine 65mg",
+    "dosage_form": "أقراص",
+    "category": "مسكن للآلام وخافض للحرارة",
+    "price_egp": 54,
+    "alternatives": ["أبيمول إكسترا", "سيتال إكسترا", "بارامول"]
+  },
+  {
+    "name_en": "Augmentin 1g",
+    "name_ar": "أوجمنتين 1 جرام",
+    "active_ingredient": "Amoxicillin 875mg + Clavulanic Acid 125mg",
+    "dosage_form": "أقراص / شراب معلق / حقن",
+    "category": "مضاد حيوي واسع المجال",
+    "price_egp": 159,
+    "alternatives": ["هاي بيوتك 1 جم", "كيورام 1 جم", "ميجاموكس 1 جم"]
+  },
+  {
     "name_en": "Cataflam 50mg",
     "name_ar": "كتافلام 50 مجم",
     "active_ingredient": "Diclofenac Potassium 50mg",
-    "dosage_form": "أقراص (20 قرص)",
-    "price_egp": 62.0,
-    "category": "مسكن ومضاد للالتهابات",
-    "alternatives": ["Catafast", "Declophen", "Voltfast"]
+    "dosage_form": "أقراص / نقط / حقن / لبوس",
+    "category": "مسكن قوي ومضاد للالتهابات",
+    "price_egp": 62,
+    "alternatives": ["كتافاست فوار", "دولفين", "فولتارين"]
+  },
+  {
+    "name_en": "Brufen 400mg",
+    "name_ar": "بروفين 400 مجم",
+    "active_ingredient": "Ibuprofen 400mg",
+    "dosage_form": "أقراص / شراب / فوار",
+    "category": "مسكن ومضاد للالتهابات وخافض للحرارة",
+    "price_egp": 55,
+    "alternatives": ["ماركوفين", "أدفيل", "ميجافين"]
+  },
+  {
+    "name_en": "Antinal",
+    "name_ar": "أنتينال",
+    "active_ingredient": "Nifuroxazide 200mg",
+    "dosage_form": "كبسولات / شراب معلق",
+    "category": "مطهر معوي وعلاج الإسهال",
+    "price_egp": 36,
+    "alternatives": ["ستربتوكين", "داياكس", "نانازوكسيد"]
+  },
+  {
+    "name_en": "Flagyl 500mg",
+    "name_ar": "فلاجيل 500 مجم",
+    "active_ingredient": "Metronidazole 500mg",
+    "dosage_form": "أقراص / شراب / محلول وريدي",
+    "category": "مطهر معوي ومضاد للطفيليات والبكتيريا اللاهوائية",
+    "price_egp": 30,
+    "alternatives": ["أمريزول 500", "دوموزول", "ميتروزول"]
+  },
+  {
+    "name_en": "Controloc 40mg",
+    "name_ar": "كونترولوك 40 مجم",
+    "active_ingredient": "Pantoprazole 40mg",
+    "dosage_form": "أقراص / حقن وريدية",
+    "category": "علاج حموضة وارتجاع وقرحة المعدة",
+    "price_egp": 144,
+    "alternatives": ["بانتوزول 40", "زوركال 40", "بروتون 40"]
+  },
+  {
+    "name_en": "Nexium 40mg",
+    "name_ar": "نيكسيوم 40 مجم",
+    "active_ingredient": "Esomeprazole 40mg",
+    "dosage_form": "أقراص / أكياس فوارة / حقن",
+    "category": "علاج ارتجاع المريء وقرحة المعدة",
+    "price_egp": 210,
+    "alternatives": ["إيزوميلودان 40", "إيزوغام 40", "نكسيماتش"]
+  },
+  {
+    "name_en": "Gaviscon Advance",
+    "name_ar": "جافيسكون أدفانس",
+    "active_ingredient": "Sodium Alginate + Potassium Bicarbonate",
+    "dosage_form": "شراب معلق / أكياس",
+    "category": "علاج فوري لحرقة المعدة والارتجاع",
+    "price_egp": 115,
+    "alternatives": ["مالوكس بلس", "ميكوجيل", "إبيكوجيل"]
+  },
+  {
+    "name_en": "Concor 5mg",
+    "name_ar": "كونكور 5 مجم",
+    "active_ingredient": "Bisoprolol Fumarate 5mg",
+    "dosage_form": "أقراص",
+    "category": "علاج ارتفاع ضغط الدم وتنظيم ضربات القلب",
+    "price_egp": 84,
+    "alternatives": ["بيزوكارد 5", "بيستول 5", "إيجيبرولول"]
+  },
+  {
+    "name_en": "Plavix 75mg",
+    "name_ar": "بلافيكس 75 مجم",
+    "active_ingredient": "Clopidogrel 75mg",
+    "dosage_form": "أقراص",
+    "category": "مضاد لتجلط الدم والوقاية من الجلطات",
+    "price_egp": 266,
+    "alternatives": ["كلوبيكس 75", "مايوجريل 75", "ستروكا 75"]
+  },
+  {
+    "name_en": "Aspocid 75mg",
+    "name_ar": "أسبوسيد 75 مجم",
+    "active_ingredient": "Acetylsalicylic Acid 75mg",
+    "dosage_form": "أقراص للمضغ",
+    "category": "الوقاية من الجلطات وتسييل الدم",
+    "price_egp": 18,
+    "alternatives": ["جوسبرين 81", "إيزاكارد 75", "أجريكس"]
+  },
+  {
+    "name_en": "Glucophage 1000mg",
+    "name_ar": "جلوكوفاج 1000 مجم",
+    "active_ingredient": "Metformin HCl 1000mg",
+    "dosage_form": "أقراص",
+    "category": "تنظيم السكر في الدم (النوع الثاني)",
+    "price_egp": 66,
+    "alternatives": ["سيدوفاج 1000", "أومفورمين 1000", "ديافاج"]
+  },
+  {
+    "name_en": "Amaryl 2mg",
+    "name_ar": "أماريل 2 مجم",
+    "active_ingredient": "Glimepiride 2mg",
+    "dosage_form": "أقراص",
+    "category": "علاج مرض السكري من النوع الثاني",
+    "price_egp": 65,
+    "alternatives": ["دولسيل 2", "جليماكس 2", "ديابينور"]
+  },
+  {
+    "name_en": "Lipitor 20mg",
+    "name_ar": "ليبيتور 20 مجم",
+    "active_ingredient": "Atorvastatin 20mg",
+    "dosage_form": "أقراص",
+    "category": "خفض الكوليسترول والدهون الثلاثية",
+    "price_egp": 175,
+    "alternatives": ["أتور 20", "تورفاست 20", "ليبوماكس 20"]
+  },
+  {
+    "name_en": "Crestor 10mg",
+    "name_ar": "كريستور 10 مجم",
+    "active_ingredient": "Rosuvastatin 10mg",
+    "dosage_form": "أقراص",
+    "category": "خفض الكوليسترول والوقاية من تصلب الشرايين",
+    "price_egp": 240,
+    "alternatives": ["روزاستور 10", "كوليستروستات 10", "سوفاست 10"]
+  },
+  {
+    "name_en": "Telfast 180mg",
+    "name_ar": "تلفاست 180 مجم",
+    "active_ingredient": "Fexofenadine HCl 180mg",
+    "dosage_form": "أقراص / شراب",
+    "category": "مضاد للحساسية والجيوب الأنفية (لا يسبب النعاس)",
+    "price_egp": 98,
+    "alternatives": ["فاستيل 180", "فيكسون 180", "أليرفين"]
+  },
+  {
+    "name_en": "Zyrtec",
+    "name_ar": "زيرتك",
+    "active_ingredient": "Cetirizine Dihydrochloride 10mg",
+    "dosage_form": "أقراص / شراب / نقط",
+    "category": "مضاد للحساسية والرشح والهرش",
+    "price_egp": 64,
+    "alternatives": ["سيتراك", "إيباستيل", "كلاريتين"]
+  },
+  {
+    "name_en": "Otrivin Adult",
+    "name_ar": "أوتريفين للكبار",
+    "active_ingredient": "Xylometazoline HCl 0.1%",
+    "dosage_form": "نقط للأنف / بخاخ",
+    "category": "علاج احتقان وانسداد الأنف",
+    "price_egp": 25,
+    "alternatives": ["بالكيز", "أفرين", "نازوستوب"]
+  },
+  {
+    "name_en": "Alphintern",
+    "name_ar": "ألفينترن",
+    "active_ingredient": "Chymotrypsin + Trypsin",
+    "dosage_form": "أقراص مغلفة",
+    "category": "مضاد للتورم والالتهابات بعد العمليات والكدمات",
+    "price_egp": 63,
+    "alternatives": ["أम्बيزيم جي", "ماكسيلاز شراب", "نيو بيزيم"]
+  },
+  {
+    "name_en": "Voltaren Emulgel",
+    "name_ar": "فولتارين إيملجل",
+    "active_ingredient": "Diclofenac Diethylamine 1%",
+    "dosage_form": "جل موضعي",
+    "category": "مسكن موضعي لآلام المفاصل والعضلات",
+    "price_egp": 76,
+    "alternatives": ["أولفن جل", "رومافن جل", "ديكلوفين جل"]
+  },
+  {
+    "name_en": "Milga",
+    "name_ar": "ميلجا",
+    "active_ingredient": "Benfotiamine + Vitamin B6 + Vitamin B12",
+    "dosage_form": "أقراص",
+    "category": "مقوي للأعصاب وعلاج التهاب الأطراف",
+    "price_egp": 84,
+    "alternatives": ["نيوروتون", "نيوروفيت", "ليميتلس ميلجا ماكس"]
+  },
+  {
+    "name_en": "Centrum Lutein",
+    "name_ar": "سنتروم ليوتين",
+    "active_ingredient": "Multivitamins + Minerals + Lutein",
+    "dosage_form": "أقراص",
+    "category": "مكمل غذائي شامل لرفع المناعة والطاقة",
+    "price_egp": 350,
+    "alternatives": ["فيتاماكس بلس", "كيروفيت", "رويال فيت جي"]
+  },
+  {
+    "name_en": "Hibiotic 1g",
+    "name_ar": "هاي بيوتك 1 جرام",
+    "active_ingredient": "Amoxicillin 875mg + Clavulanic Acid 125mg",
+    "dosage_form": "أقراص / شراب معلق",
+    "category": "مضاد حيوي واسع المجال",
+    "price_egp": 118,
+    "alternatives": ["أوجمنتين 1 جم", "كيورام 1 جم", "إيموكسكلاف"]
+  },
+  {
+    "name_en": "Zithromax 500mg",
+    "name_ar": "زيثروماكس 500 مجم",
+    "active_ingredient": "Azithromycin 500mg",
+    "dosage_form": "كبسولات / شراب معلق",
+    "category": "مضاد حيوي لالتهابات الجهاز التنفسي والحلق",
+    "price_egp": 112,
+    "alternatives": ["زيسروسين 500", "أزيروليد 500", "زيثروكان"]
+  },
+  {
+    "name_en": "Ciprofar 500mg",
+    "name_ar": "سيبروفار 500 مجم",
+    "active_ingredient": "Ciprofloxacin 500mg",
+    "dosage_form": "أقراص / قطرة",
+    "category": "مضاد حيوي لالتهابات المسالك البولية والجهاز الهضمي",
+    "price_egp": 54,
+    "alternatives": ["سيبروباي 500", "سيبروسين 500", "رانسيبروف"]
+  },
+  {
+    "name_en": "Bronchicum Elixir",
+    "name_ar": "برونشيكم إلكسير",
+    "active_ingredient": "Thyme Herb Extract + Primula Root",
+    "dosage_form": "شراب عشبي",
+    "category": "مهدئ للسعال وطارد للبلغم",
+    "price_egp": 58,
+    "alternatives": ["أوبلكس", "توسكان", "إيفيبرونت"]
+  },
+  {
+    "name_en": "Maalox Plus",
+    "name_ar": "مالوكس بلس",
+    "active_ingredient": "Aluminium Hydroxide + Magnesium Hydroxide + Simethicone",
+    "dosage_form": "شراب معلق / أكياس / أقراص مضغ",
+    "category": "علاج الحموضة والانتفاخ وعسر الهضم",
+    "price_egp": 75,
+    "alternatives": ["ميكوجيل", "جافيسكون", "إبيكوجيل"]
+  },
+  {
+    "name_en": "Cetal",
+    "name_ar": "سيتال",
+    "active_ingredient": "Paracetamol 500mg",
+    "dosage_form": "أقراص / شراب / نقط / لبوس",
+    "category": "خافض للحرارة ومسكن آمن للأطفال والكبار",
+    "price_egp": 24,
+    "alternatives": ["أبيمول", "بارامول", "بنادول الأزرق"]
   }
 ]
