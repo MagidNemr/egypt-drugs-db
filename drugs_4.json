@@ -1,0 +1,272 @@
+[
+  {
+    "name_en": "Atacand 16mg",
+    "name_ar": "أتاكاند 16 مجم",
+    "active_ingredient": "Candesartan Cilexetil 16mg",
+    "dosage_form": "أقراص",
+    "category": "علاج ارتفاع ضغط الدم وقصور القلب",
+    "price_egp": 165,
+    "alternatives": ["كاندلكان 16", "بلوبرس 16", "أملو"]
+  },
+  {
+    "name_en": "Norvasc 5mg",
+    "name_ar": "نورفاسك 5 مجم",
+    "active_ingredient": "Amlodipine 5mg",
+    "dosage_form": "أقراص",
+    "category": "علاج ارتفاع ضغط الدم والذبحة الصدرية",
+    "price_egp": 115,
+    "alternatives": ["ألكابريس 5", "أملوديبين 5", "مايوديبين 5"]
+  },
+  {
+    "name_en": "Natrilix SR 1.5mg",
+    "name_ar": "ناتريليكس إس آر 1.5 مجم",
+    "active_ingredient": "Indapamide 1.5mg",
+    "dosage_form": "أقراص ممتدة المفعول",
+    "category": "مدر للبول وعلاج ارتفاع ضغط الدم",
+    "price_egp": 86,
+    "alternatives": ["ديوريتيكس", "إنداباميد", "لازيكس"]
+  },
+  {
+    "name_en": "Lasix 40mg",
+    "name_ar": "لازيكس 40 مجم",
+    "active_ingredient": "Furosemide 40mg",
+    "dosage_form": "أقراص / أمبولات",
+    "category": "مدر قوي للبول وعلاج احتباس السوائل",
+    "price_egp": 32,
+    "alternatives": ["فيوروسيميد", "إيديميكس", "تورزيريتيك"]
+  },
+  {
+    "name_en": "Aldactone 25mg",
+    "name_ar": "ألداكتون 25 مجم",
+    "active_ingredient": "Spironolactone 25mg",
+    "dosage_form": "أقراص",
+    "category": "مدر للبول حافظ للبوتاسيوم وعلاج تورم الجسم",
+    "price_egp": 58,
+    "alternatives": ["سبيرونولاكتون", "سبكتون", "ألداكتازيد"]
+  },
+  {
+    "name_en": "Diamicron MR 60mg",
+    "name_ar": "دياميكرون إم آر 60 مجم",
+    "active_ingredient": "Gliclazide 60mg",
+    "dosage_form": "أقراص معدلة الإطلاق",
+    "category": "علاج مرض السكري من النوع الثاني",
+    "price_egp": 124,
+    "alternatives": ["جليكلازيد 60", "ديابيتون", "أماريل"]
+  },
+  {
+    "name_en": "Forxiga 10mg",
+    "name_ar": "فورسيجا 10 مجم",
+    "active_ingredient": "Dapagliflozin 10mg",
+    "dosage_form": "أقراص",
+    "category": "علاج السكري من النوع الثاني وحماية القلب والكلى",
+    "price_egp": 465,
+    "alternatives": ["داباجليفلوزين 10", "إمباجليفلوزين", "جارديانس"]
+  },
+  {
+    "name_en": "Jardiance 10mg",
+    "name_ar": "جارديانس 10 مجم",
+    "active_ingredient": "Empagliflozin 10mg",
+    "dosage_form": "أقراص",
+    "category": "علاج السكري من النوع الثاني وتقليل مخاطر القلب",
+    "price_egp": 490,
+    "alternatives": ["إمباكوزا 10", "فورسيجا 10", "جليفلوزاميت"]
+  },
+  {
+    "name_en": "Galvus Met 50/1000",
+    "name_ar": "جالفس ميت 50/1000",
+    "active_ingredient": "Vildagliptin 50mg + Metformin 1000mg",
+    "dosage_form": "أقراص",
+    "category": "تنظيم مستوى السكر التراكمي واليومي",
+    "price_egp": 345,
+    "alternatives": ["فيلداجلوز بلس", "شوجارلو بلس", "جانوميت"]
+  },
+  {
+    "name_en": "Celebrex 200mg",
+    "name_ar": "سيليبركس 200 مجم",
+    "active_ingredient": "Celecoxib 200mg",
+    "dosage_form": "كبسولات",
+    "category": "مسكن لآلام المفاصل والخشونة والروماتويد (آمن على المعدة)",
+    "price_egp": 174,
+    "alternatives": ["سيليكوكسيب 200", "أركوكسيا 90", "موبيك 15"]
+  },
+  {
+    "name_en": "Arcoxia 90mg",
+    "name_ar": "أركوكسيا 90 مجم",
+    "active_ingredient": "Etoricoxib 90mg",
+    "dosage_form": "أقراص",
+    "category": "مضاد للالتهابات ومسكن لآلام المفاصل والنقرس",
+    "price_egp": 195,
+    "alternatives": ["إيتوريكوكسيب 90", "أنسيلاكوكس 90", "سيليبركس"]
+  },
+  {
+    "name_en": "Mobic 15mg",
+    "name_ar": "موبيك 15 مجم",
+    "active_ingredient": "Meloxicam 15mg",
+    "dosage_form": "أقراص / أمبولات / لبوس",
+    "category": "علاج التهاب المفاصل والفقرات والخشونة",
+    "price_egp": 92,
+    "alternatives": ["ميلوكسيكام 15", "موف إيزي", "أنتيكوكس 2"]
+  },
+  {
+    "name_en": "Dorofen",
+    "name_ar": "دوروفين",
+    "active_ingredient": "Glucosamine Sulphate + Ginkgo Biloba",
+    "dosage_form": "كبسولات",
+    "category": "علاج خشونة الركبة والمفاصل وتآكل الغضاريف",
+    "price_egp": 138,
+    "alternatives": ["جينوفيل", "جوينت آيس", "سي اتش ألفا"]
+  },
+  {
+    "name_en": "Genuphil",
+    "name_ar": "جينوفيل",
+    "active_ingredient": "Glucosamine + Chondroitin + MSM",
+    "dosage_form": "أقراص / شراب",
+    "category": "بناء الغضاريف وتخفيف آلام وخشونة المفاصل",
+    "price_egp": 185,
+    "alternatives": ["دوروفين", "جوينت كير", "كوندرويتين"]
+  },
+  {
+    "name_en": "Allerfin",
+    "name_ar": "أليرفين",
+    "active_ingredient": "Chlorpheniramine Maleate 4mg",
+    "dosage_form": "أقراص / شراب",
+    "category": "علاج الحساسية والهرش والرشح",
+    "price_egp": 18,
+    "alternatives": ["أنالليرج", "هيستازين", "تلفاست"]
+  },
+  {
+    "name_en": "Claritine 10mg",
+    "name_ar": "كلاريتين 10 مجم",
+    "active_ingredient": "Loratadine 10mg",
+    "dosage_form": "أقراص / شراب",
+    "category": "مضاد للحساسية والجيوب الأنفية (لا يسبب النعاس)",
+    "price_egp": 76,
+    "alternatives": ["لوراتادين 10", "موسيدين 10", "لوراتان"]
+  },
+  {
+    "name_en": "Nasonex Nasal Spray",
+    "name_ar": "نازونكس بخاخ للأنف",
+    "active_ingredient": "Mometasone Furoate 50mcg",
+    "dosage_form": "بخاخ للأنف",
+    "category": "علاج حساسية الأنف المزمنة والجيوب الأنفية",
+    "price_egp": 145,
+    "alternatives": ["تيكانيز بخاخ", "فليكسونيز بخاخ", "أفاميس بخاخ"]
+  },
+  {
+    "name_en": "Avamys Nasal Spray",
+    "name_ar": "أفاميس بخاخ للأنف",
+    "active_ingredient": "Fluticasone Furoate 27.5mcg",
+    "dosage_form": "بخاخ للأنف",
+    "category": "علاج التهاب وحساسية الأنف والاحتقان المزمن",
+    "price_egp": 168,
+    "alternatives": ["فليكسونيز بخاخ", "نازونكس بخاخ", "رينوكورت"]
+  },
+  {
+    "name_en": "Lamisil Cream",
+    "name_ar": "كريم لاميزيل",
+    "active_ingredient": "Terbinafine HCl 1%",
+    "dosage_form": "كريم موضعي / بخاخ / أقراص",
+    "category": "مضاد للفطريات والتينيا وفطريات القدم",
+    "price_egp": 64,
+    "alternatives": ["تيربين كريم", "فنجيكان", "دكتارين كريم"]
+  },
+  {
+    "name_en": "Daktarin Oral Gel",
+    "name_ar": "دكتارين جل للفم",
+    "active_ingredient": "Miconazole 2%",
+    "dosage_form": "جل للفم",
+    "category": "علاج فطريات الفم واللسان عند الرضع والكبار",
+    "price_egp": 46,
+    "alternatives": ["ميكوناز جل", "نيستاتين نقط", "أوراكيور جل"]
+  },
+  {
+    "name_en": "Acretin 0.05% Cream",
+    "name_ar": "كريم أكرتين 0.05%",
+    "active_ingredient": "Tretinoin 0.05%",
+    "dosage_form": "كريم موضعي",
+    "category": "علاج حب الشباب وتقشير البشرة وتجديد الخلايا",
+    "price_egp": 24,
+    "alternatives": ["ماربالين كريم", "أدابالين جل", "ديفرين جل"]
+  },
+  {
+    "name_en": "Adapalene Gel",
+    "name_ar": "أدابالين جل",
+    "active_ingredient": "Adapalene 0.1%",
+    "dosage_form": "جل موضعي",
+    "category": "علاج حب الشباب والرؤوس السوداء",
+    "price_egp": 28,
+    "alternatives": ["ديفرين جل", "ماربالين كريم", "أكرتين"]
+  },
+  {
+    "name_en": "Panthenol Cream",
+    "name_ar": "كريم بانثينول",
+    "active_ingredient": "Dexpanthenol 2%",
+    "dosage_form": "كريم مرطب للجلد",
+    "category": "ترطيب البشرة وعلاج الجفاف والتشققات والالتهابات",
+    "price_egp": 26,
+    "alternatives": ["بيبانثين كريم", "كيو في كريم", "شان جل"]
+  },
+  {
+    "name_en": "Zovirax Cream",
+    "name_ar": "كريم زوفيراكس",
+    "active_ingredient": "Acyclovir 5%",
+    "dosage_form": "كريم موضعي / أقراص",
+    "category": "مضاد للفيروسات وعلاج الهربس وقرح الشفاه",
+    "price_egp": 56,
+    "alternatives": ["أسيكلوفير كريم", "فيروستات", "لوفير"]
+  },
+  {
+    "name_en": "Ambezim-G",
+    "name_ar": "أمبيزيم جي",
+    "active_ingredient": "Trypsin + Chymotrypsin",
+    "dosage_form": "أقراص مغلفة",
+    "category": "مضاد للتورم والالتهابات بعد الإصابات والعمليات",
+    "price_egp": 64,
+    "alternatives": ["ألفينترن", "ماكسيلاز شراب", "نيو بيزيم"]
+  },
+  {
+    "name_en": "Maxilase Syrup",
+    "name_ar": "ماكسيلاز شراب",
+    "active_ingredient": "Alpha-Amylase 200 U/ml",
+    "dosage_form": "شراب",
+    "category": "مضاد للتورم والتهابات الحلق واللوزتين للأطفال والكبار",
+    "price_egp": 56,
+    "alternatives": ["ميجاليز شراب", "ألفينترن", "أمبيزيم"]
+  },
+  {
+    "name_en": "Flagyl Suspension",
+    "name_ar": "فلاجيل شراب للأطفال",
+    "active_ingredient": "Metronidazole 125mg/5ml",
+    "dosage_form": "شراب معلق",
+    "category": "مطهر معوي وعلاج الأميبا والطفيليات للأطفال",
+    "price_egp": 25,
+    "alternatives": ["أمريزول شراب", "أنتينال شراب", "نانازوكسيد شراب"]
+  },
+  {
+    "name_en": "Nanazoxid 500mg",
+    "name_ar": "نانازوكسيد 500 مجم",
+    "active_ingredient": "Nitazoxanide 500mg",
+    "dosage_form": "أقراص / شراب معلق",
+    "category": "مطهر معوي واسع المجال وعلاج الإسهال والطفيليات",
+    "price_egp": 72,
+    "alternatives": ["نيتازود 500", "أنتينال", "فلاجيل"]
+  },
+  {
+    "name_en": "Librax",
+    "name_ar": "ليبراكس",
+    "active_ingredient": "Chlordiazepoxide + Clidinium Bromide",
+    "dosage_form": "أقراص مغلفة",
+    "category": "علاج تقلصات القولون العصبي وقرحة المعدة العصبية",
+    "price_egp": 48,
+    "alternatives": ["كولوفيرين", "دوسباتالين", "فيسرالجين"]
+  },
+  {
+    "name_en": "Duspatalin Retard 200mg",
+    "name_ar": "دوسباتالين ريتارد 200 مجم",
+    "active_ingredient": "Mebeverine HCl 200mg",
+    "dosage_form": "كبسولات ممتدة المفعول",
+    "category": "علاج تقلصات وآلام القولون العصبي",
+    "price_egp": 118,
+    "alternatives": ["كولوفيرين إيه", "كولوسبازمين فورت", "ميبيفرين"]
+  }
+]
