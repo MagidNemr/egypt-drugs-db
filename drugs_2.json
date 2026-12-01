@@ -1,0 +1,272 @@
+[
+  {
+    "name_en": "Panadol Cold & Flu",
+    "name_ar": "بنادول كولد آند فلو",
+    "active_ingredient": "Paracetamol + Pseudoephedrine + Chlorpheniramine",
+    "dosage_form": "أقراص",
+    "category": "علاج أعراض البرد والإنفلونزا والرشح",
+    "price_egp": 66,
+    "alternatives": ["كونجستال", "كومتركس", "فلورست"]
+  },
+  {
+    "name_en": "Comtrex",
+    "name_ar": "كومتركس",
+    "active_ingredient": "Paracetamol + Pseudoephedrine + Brompheniramine",
+    "dosage_form": "أقراص",
+    "category": "علاج الزكام واحتقان الأنف والجيوب الأنفية",
+    "price_egp": 54,
+    "alternatives": ["كونجستال", "وان تو ثري 123", "بنادول كولد آند فلو"]
+  },
+  {
+    "name_en": "Dolphin 50mg",
+    "name_ar": "دولفين 50 مجم",
+    "active_ingredient": "Diclofenac Sodium 50mg",
+    "dosage_form": "لبوس / أقراص",
+    "category": "مسكن للآلام وخافض للحرارة ومضاد للالتهابات",
+    "price_egp": 35,
+    "alternatives": ["فولتارين", "كتافلام", "إبيفيناك"]
+  },
+  {
+    "name_en": "Catafast 50mg",
+    "name_ar": "كتافاست 50 مجم",
+    "active_ingredient": "Diclofenac Potassium 50mg",
+    "dosage_form": "أكياس فوارة",
+    "category": "مسكن سريع المفعول لآلام الأسنان والصداع والمفاصل",
+    "price_egp": 72,
+    "alternatives": ["كتافلام", "رابيفلام", "أدويفلام"]
+  },
+  {
+    "name_en": "Oplex",
+    "name_ar": "أوبلكس",
+    "active_ingredient": "Oxomemazine + Guaifenesin + Paracetamol",
+    "dosage_form": "شراب",
+    "category": "مهدئ للسعال وطارد للبلغم",
+    "price_egp": 38,
+    "alternatives": ["توسكان", "برونشيكم", "سيلجون"]
+  },
+  {
+    "name_en": "Tusskan",
+    "name_ar": "توسكان",
+    "active_ingredient": "Dextromethorphan + Guaifenesin + Ephedrine",
+    "dosage_form": "شراب",
+    "category": "علاج الكحة المصحوبة ببلغم وتوسيع الشعب الهوائية",
+    "price_egp": 36,
+    "alternatives": ["أوبلكس", "برونكوفين", "ميوكوسول"]
+  },
+  {
+    "name_en": "Mucosol",
+    "name_ar": "ميوكوسول",
+    "active_ingredient": "Carbocisteine",
+    "dosage_form": "كبسولات / شراب للكبار والأطفال",
+    "category": "مذيب وطارد للبلغم",
+    "price_egp": 34,
+    "alternatives": ["سولفودين", "ميوكوفللين", "بيسلفون"]
+  },
+  {
+    "name_en": "Megamox 1g",
+    "name_ar": "ميجاموكس 1 جرام",
+    "active_ingredient": "Amoxicillin 875mg + Clavulanic Acid 125mg",
+    "dosage_form": "أقراص / شراب معلق",
+    "category": "مضاد حيوي واسع المجال",
+    "price_egp": 135,
+    "alternatives": ["أوجمنتين 1 جم", "هاي بيوتك 1 جم", "كيورام 1 جم"]
+  },
+  {
+    "name_en": "Curam 1g",
+    "name_ar": "كيورام 1 جرام",
+    "active_ingredient": "Amoxicillin 875mg + Clavulanic Acid 125mg",
+    "dosage_form": "أقراص / شراب معلق",
+    "category": "مضاد حيوي واسع المجال لالتهابات الجهاز التنفسي والأذن",
+    "price_egp": 128,
+    "alternatives": ["أوجمنتين 1 جم", "هاي بيوتك 1 جم", "ميجاموكس 1 جم"]
+  },
+  {
+    "name_en": "Tavacin 500mg",
+    "name_ar": "تافاسين 500 مجم",
+    "active_ingredient": "Levofloxacin 500mg",
+    "dosage_form": "أقراص",
+    "category": "مضاد حيوي لالتهابات الجيوب الأنفية والرئة والمسالك",
+    "price_egp": 115,
+    "alternatives": ["تافانيك 500", "ليفوكسين 500", "يونيفلوكس"]
+  },
+  {
+    "name_en": "Streptoquin",
+    "name_ar": "ستربتوكين",
+    "active_ingredient": "Diiodohydroxyquinoline + Phthalylsulfathiazole + Streptomycin",
+    "dosage_form": "أقراص / شراب معلق",
+    "category": "مطهر معوي وعلاج الإسهال والتقلصات",
+    "price_egp": 32,
+    "alternatives": ["أنتينال", "داياكس", "كابكت مركب"]
+  },
+  {
+    "name_en": "Visceralgine",
+    "name_ar": "فيسرالجين",
+    "active_ingredient": "Tiemonium Methylsulphate 50mg",
+    "dosage_form": "أقراص / شراب / أمبولات",
+    "category": "مضاد للتقلصات والمغص المعوي والكلوي",
+    "price_egp": 38,
+    "alternatives": ["سبازموفين", "بسكوبان", "تيموجين"]
+  },
+  {
+    "name_en": "Buscopan",
+    "name_ar": "بسكوبان",
+    "active_ingredient": "Hyoscine Butylbromide 10mg",
+    "dosage_form": "أقراص / أمبولات",
+    "category": "علاج تقلصات المعدة والقولون والمغص",
+    "price_egp": 48,
+    "alternatives": ["فيسرالجين", "سبازموفرى", "كولوفيرين"]
+  },
+  {
+    "name_en": "Coloverin D",
+    "name_ar": "كولوفيرين د",
+    "active_ingredient": "Mebeverine HCl + Dimethicone",
+    "dosage_form": "أقراص",
+    "category": "علاج القولون العصبي والانتفاخ والغازات",
+    "price_egp": 84,
+    "alternatives": ["دوسباتالين", "كولوسبازمين فورت", "جاست ريج"]
+  },
+  {
+    "name_en": "Gast-Reg 200mg",
+    "name_ar": "جاست ريج 200 مجم",
+    "active_ingredient": "Trimebutine Maleate 200mg",
+    "dosage_form": "أقراص / شراب / لبوس",
+    "category": "تنظيم حركة الأمعاء وعلاج القولون العصبي",
+    "price_egp": 68,
+    "alternatives": ["تريتون 200", "ديبريدات", "كولوفيرين"]
+  },
+  {
+    "name_en": "Motilium",
+    "name_ar": "موتيليوم",
+    "active_ingredient": "Domperidone 10mg",
+    "dosage_form": "أقراص / شراب معلق",
+    "category": "مضاد للقيء والغثيان وتحسين حركة المعدة",
+    "price_egp": 62,
+    "alternatives": ["موتينورم", "دومبيدون", "جاستروموتيل"]
+  },
+  {
+    "name_en": "Fucidin Cream",
+    "name_ar": "كريم فيوسيدين",
+    "active_ingredient": "Fusidic Acid 2%",
+    "dosage_form": "كريم / مرهم موضعي",
+    "category": "مضاد حيوي موضعي لعلاج الدمامل والتهابات الجلد",
+    "price_egp": 54,
+    "alternatives": ["فيوسيباكت", "فيوسيدرم", "جاراميسين"]
+  },
+  {
+    "name_en": "Kenacomb Cream",
+    "name_ar": "كريم كيناكومب",
+    "active_ingredient": "Triamcinolone + Neomycin + Gramicidin + Nystatin",
+    "dosage_form": "كريم / مرهم موضعي",
+    "category": "علاج التهابات الجلد الفطرية والبكتيرية والتسلخات",
+    "price_egp": 46,
+    "alternatives": ["ميكسدرم", "ترايدرم", "بانديرمال"]
+  },
+  {
+    "name_en": "Mebo Ointment",
+    "name_ar": "مرهم ميبو",
+    "active_ingredient": "Beta-Sitosterol 0.25%",
+    "dosage_form": "مرهم موضعي",
+    "category": "علاج الحروق والجروح وتجديد خلايا الجلد",
+    "price_egp": 98,
+    "alternatives": ["بيرناسورس", "سيلفرزين", "هيلوسول"]
+  },
+  {
+    "name_en": "Betaderm Cream",
+    "name_ar": "كريم بيتاديرم",
+    "active_ingredient": "Betamethasone Valerate 0.1%",
+    "dosage_form": "كريم / مرهم",
+    "category": "علاج الأكزيما والالتهابات الجلدية والحكة",
+    "price_egp": 24,
+    "alternatives": ["إليكا", "ديرموفيت", "توب جيل"]
+  },
+  {
+    "name_en": "Dimra",
+    "name_ar": "ديمرا",
+    "active_ingredient": "Methocarbamol 500mg + Diclofenac Potassium 50mg",
+    "dosage_form": "أقراص",
+    "category": "باسط للعضلات ومسكن لآلام الظهر والرقبة",
+    "price_egp": 66,
+    "alternatives": ["مالتي ريلاكس", "مايولجين", "ريلاكسون"]
+  },
+  {
+    "name_en": "Multi-Relax 10mg",
+    "name_ar": "مالتي ريلاكس 10 مجم",
+    "active_ingredient": "Cyclobenzaprine HCl 10mg",
+    "dosage_form": "أقراص",
+    "category": "باسط قوي للعضلات وعلاج الشد العضلي",
+    "price_egp": 54,
+    "alternatives": ["ديمرا", "سيردالود", "فلكسيريل"]
+  },
+  {
+    "name_en": "Daflon 500mg",
+    "name_ar": "دافلون 500 مجم",
+    "active_ingredient": "Diosmin 450mg + Hesperidin 50mg",
+    "dosage_form": "أقراص",
+    "category": "مقوي للأوعية الدموية وعلاج البواسير والدوالي",
+    "price_egp": 156,
+    "alternatives": ["ديوسمين بلس", "دافريكس", "فيناكيور"]
+  },
+  {
+    "name_en": "Procto-Glyvenol",
+    "name_ar": "بروكتو جليفينول",
+    "active_ingredient": "Tribenoside + Lidocaine",
+    "dosage_form": "كريم شرجي / لبوس",
+    "category": "علاج البواسير الداخلية والخارجية وتخفيف الألم",
+    "price_egp": 88,
+    "alternatives": ["فاكتو", "سيدوبروكت", "نيوهيلار"]
+  },
+  {
+    "name_en": "Eltroxin 50mcg",
+    "name_ar": "التروكسين 50 ميكروجرام",
+    "active_ingredient": "Levothyroxine Sodium 50mcg",
+    "dosage_form": "أقراص",
+    "category": "علاج قصور وخمول الغدة الدرقية",
+    "price_egp": 58,
+    "alternatives": ["يوثيروكس 50", "ثيروكسين"]
+  },
+  {
+    "name_en": "Janumet 50/1000",
+    "name_ar": "جانوميت 50/1000",
+    "active_ingredient": "Sitagliptin 50mg + Metformin 1000mg",
+    "dosage_form": "أقراص",
+    "category": "تنظيم مستوى السكر في الدم (النوع الثاني)",
+    "price_egp": 365,
+    "alternatives": ["جالفس ميت 50/1000", "جليبتس بلس", "سيتاجليبتين بلس"]
+  },
+  {
+    "name_en": "Tritace 5mg",
+    "name_ar": "تريتاس 5 مجم",
+    "active_ingredient": "Ramipril 5mg",
+    "dosage_form": "أقراص",
+    "category": "علاج ارتفاع ضغط الدم وحماية الكلى والقلب",
+    "price_egp": 88,
+    "alternatives": ["راميبريل 5", "ألتياص", "زستريل"]
+  },
+  {
+    "name_en": "Exforge 5/160",
+    "name_ar": "إكسفورج 5/160",
+    "active_ingredient": "Amlodipine 5mg + Valsartan 160mg",
+    "dosage_form": "أقراص",
+    "category": "علاج ارتفاع ضغط الدم الشديد",
+    "price_egp": 225,
+    "alternatives": ["أملوديبين فالسارتان", "كوفالسارتان", "بلوكاتينس"]
+  },
+  {
+    "name_en": "Ursolvin 250mg",
+    "name_ar": "أورسولفين 250 مجم",
+    "active_ingredient": "Ursodeoxycholic Acid 250mg",
+    "dosage_form": "كبسولات",
+    "category": "إذابة حصوات المرارة وتحسين وظائف الكبد",
+    "price_egp": 110,
+    "alternatives": ["أورسوجول", "ليفاكول", "أورسوفالك"]
+  },
+  {
+    "name_en": "Rowachol",
+    "name_ar": "رواكول",
+    "active_ingredient": "Essential Oils (Pinene + Menthol + Cineole)",
+    "dosage_form": "كبسولات رخوة",
+    "category": "علاج تقلصات المرارة والمساعدة في تفتيت الحصوات",
+    "price_egp": 65,
+    "alternatives": ["أورسولفين", "سبازموكول"]
+  }
+]
