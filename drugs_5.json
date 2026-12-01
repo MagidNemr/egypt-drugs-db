@@ -1,0 +1,272 @@
+[
+  {
+    "name_en": "Folic Acid 5mg",
+    "name_ar": "حمض الفوليك 5 مجم",
+    "active_ingredient": "Folic Acid 5mg",
+    "dosage_form": "أقراص",
+    "category": "مكمل غذائي للوقاية من الأنيميا وتشوهات الأجنة أثناء الحمل",
+    "price_egp": 21,
+    "alternatives": ["فوليكاب 5", "ميثيكوبال", "فيروجلوبين"]
+  },
+  {
+    "name_en": "Duphaston 10mg",
+    "name_ar": "دوفاستون 10 مجم",
+    "active_ingredient": "Dydrogesterone 10mg",
+    "dosage_form": "أقراص مغلفة",
+    "category": "تثبيت الحمل وتنظيم الدورة الشهرية",
+    "price_egp": 195,
+    "alternatives": ["ديدروجسترون", "برونتوجيست", "سيكلوجيست"]
+  },
+  {
+    "name_en": "Prontogest 400mg",
+    "name_ar": "برونتوجيست 400 مجم",
+    "active_ingredient": "Progesterone 400mg",
+    "dosage_form": "لبوس مهبلي أو شرجي / أمبولات",
+    "category": "مثبت للحمل وعلاج نقص هرمون البروجسترون",
+    "price_egp": 145,
+    "alternatives": ["سيكلوجيست 400", "يوتروجيستان", "دوفاستون"]
+  },
+  {
+    "name_en": "Pregnacare Original",
+    "name_ar": "بريجناكير أوريجينال",
+    "active_ingredient": "Multivitamins + Minerals + Folic Acid + Iron",
+    "dosage_form": "أقراص",
+    "category": "مكمل غذائي شامل للحامل والجنين",
+    "price_egp": 190,
+    "alternatives": ["ماتيرنا", "بريجنا بلان", "فيتاماكس"]
+  },
+  {
+    "name_en": "Navoproxin Plus",
+    "name_ar": "نافوبروكسين بلس",
+    "active_ingredient": "Meclizine HCl 25mg + Pyridoxine (Vitamin B6) 50mg",
+    "dosage_form": "أقراص",
+    "category": "علاج القيء والغثيان والدوخة خاصة أثناء الحمل",
+    "price_egp": 54,
+    "alternatives": ["فوميبريك", "نافيدوكسين", "ديزيرست"]
+  },
+  {
+    "name_en": "Zinnat 500mg",
+    "name_ar": "زينات 500 مجم",
+    "active_ingredient": "Cefuroxime Axetil 500mg",
+    "dosage_form": "أقراص / شراب معلق",
+    "category": "مضاد حيوي واسع المجال لالتهابات الحلق والأذن والصدر",
+    "price_egp": 175,
+    "alternatives": ["سيفوروكسيم 500", "أوروكسيم 500", "سيفادروكسيل"]
+  },
+  {
+    "name_en": "Suprax 400mg",
+    "name_ar": "سوبراكس 400 مجم",
+    "active_ingredient": "Cefixime 400mg",
+    "dosage_form": "كبسولات / شراب معلق",
+    "category": "مضاد حيوي لالتهابات الجهاز التنفسي والمسالك البولية",
+    "price_egp": 156,
+    "alternatives": ["إكسيم 400", "ماجناسيف 400", "سيفيكسيم"]
+  },
+  {
+    "name_en": "Ceftriaxone 1g Vial",
+    "name_ar": "سفترياكسون 1 جرام حقن",
+    "active_ingredient": "Ceftriaxone Sodium 1g",
+    "dosage_form": "فيال للحقن العضلي أو الوريدي",
+    "category": "مضاد حيوي قوي للالتهابات البكتيرية الحادة",
+    "price_egp": 62,
+    "alternatives": ["روسيفين 1 جم", "ترياكسون 1 جم", "سيفاكسون 1 جم"]
+  },
+  {
+    "name_en": "Unasyn 375mg",
+    "name_ar": "يوناسين 375 مجم",
+    "active_ingredient": "Sultamicillin (Ampicillin + Sulbactam) 375mg",
+    "dosage_form": "أقراص / شراب / حقن",
+    "category": "مضاد حيوي لعلاج التهابات الجهاز التنفسي والجلد والمسالك",
+    "price_egp": 115,
+    "alternatives": ["ألتراسيللين", "سلتاميسيللين", "أوجمنتين"]
+  },
+  {
+    "name_en": "Garamycin Cream",
+    "name_ar": "كريم جاراميسين",
+    "active_ingredient": "Gentamicin Sulphate 0.1%",
+    "dosage_form": "كريم / مرهم موضعي",
+    "category": "مضاد حيوي موضعي لعلاج الجروح الملوثة والتهابات الجلد",
+    "price_egp": 24,
+    "alternatives": ["فيوسيدين كريم", "فيوسيباكت", "ميبو"]
+  },
+  {
+    "name_en": "Hepaticum",
+    "name_ar": "هيباتيكم",
+    "active_ingredient": "Silymarin 140mg",
+    "dosage_form": "كبسولات",
+    "category": "منشط لوظائف الكبد وحماية خلايا الكبد من الدهون والسموم",
+    "price_egp": 78,
+    "alternatives": ["ليgalon 140", "سيليمارين بلس", "هيباميرز"]
+  },
+  {
+    "name_en": "Hepa-Merz Granules",
+    "name_ar": "هيباميرز أكياس",
+    "active_ingredient": "L-Ornithine L-Aspartate 3g",
+    "dosage_form": "أكياس فوارة / أمبولات",
+    "category": "دعم وظائف الكبد وتقليل نسبة الأمونيا في الدم",
+    "price_egp": 245,
+    "alternatives": ["هيباتيكم", "أورسولفين", "ليفاجول"]
+  },
+  {
+    "name_en": "Kapect Compound",
+    "name_ar": "كابكت مركب شراب",
+    "active_ingredient": "Kaolin + Pectin + Sulphaguanidine",
+    "dosage_form": "شراب معلق",
+    "category": "علاج الإسهال والنزلات المعوية",
+    "price_egp": 24,
+    "alternatives": ["أنتينال شراب", "ستربتوكين شراب", "سميكتا أكياس"]
+  },
+  {
+    "name_en": "Smecta Sachets",
+    "name_ar": "سميكتا أكياس",
+    "active_ingredient": "Dioctahedral Smectite 3g",
+    "dosage_form": "أكياس بودرة معلقة",
+    "category": "علاج الإسهال الحاد والمزمن وحماية جدار الأمعاء للأطفال والكبار",
+    "price_egp": 54,
+    "alternatives": ["كابكت", "أنتينال", "هيدروسيف"]
+  },
+  {
+    "name_en": "Hydrosafe Sachets",
+    "name_ar": "هيدروسيف أكياس محلول جفاف",
+    "active_ingredient": "Oral Rehydration Salts (Glucose + Sodium + Potassium)",
+    "dosage_form": "أكياس محلول معالجة الجفاف",
+    "category": "تعويض السوائل والأملاح المفقودة بسبب الإسهال والقيء",
+    "price_egp": 18,
+    "alternatives": ["لواي درات", "أو آر إس", "ريبيدرات"]
+  },
+  {
+    "name_en": "Mucophylline Syrup",
+    "name_ar": "ميوكوفللين شراب",
+    "active_ingredient": "Acefylline Piperazine + Bromhexine",
+    "dosage_form": "شراب",
+    "category": "موسع للشعب الهوائية ومذيب للبلغم",
+    "price_egp": 32,
+    "alternatives": ["ميوكوسول", "أوبلكس", "فاركولين"]
+  },
+  {
+    "name_en": "Selgon 20mg",
+    "name_ar": "سيلجون 20 مجم",
+    "active_ingredient": "Pipazethate HCl 20mg",
+    "dosage_form": "أقراص / نقط / لبوس",
+    "category": "مهدئ للكحة الجافة (الناشفة)",
+    "price_egp": 28,
+    "alternatives": ["نوتوسيل شراب", "كوديلار", "توسيفان"]
+  },
+  {
+    "name_en": "Panadol Sinus",
+    "name_ar": "بنادول ساينس",
+    "active_ingredient": "Paracetamol 500mg + Pseudoephedrine 30mg",
+    "dosage_form": "أقراص",
+    "category": "علاج احتقان وصداع الجيوب الأنفية",
+    "price_egp": 64,
+    "alternatives": ["كونجستال", "كومتركس", "سينوليرج"]
+  },
+  {
+    "name_en": "Reparil-Gel N",
+    "name_ar": "ريباريل جل إن",
+    "active_ingredient": "Aescin + Diethylamine Salicylate",
+    "dosage_form": "جل موضعي",
+    "category": "علاج الكدمات والتورم والالتواءات وآلام المفاصل",
+    "price_egp": 68,
+    "alternatives": ["ألفاكادول جل", "فولتارين جل", "هيموكلار كريم"]
+  },
+  {
+    "name_en": "Hemoclar Cream",
+    "name_ar": "كريم هيموكلار",
+    "active_ingredient": "Pentosan Polysulfate Sodium 0.5%",
+    "dosage_form": "كريم موضعي",
+    "category": "إزالة التجمعات الدموية والكدمات وتورم ما بعد الحقن",
+    "price_egp": 42,
+    "alternatives": ["ريباريل جل", "ثرمبوفوب جل", "هيرودويد"]
+  },
+  {
+    "name_en": "Isoptin 80mg",
+    "name_ar": "إيزوبتين 80 مجم",
+    "active_ingredient": "Verapamil HCl 80mg",
+    "dosage_form": "أقراص",
+    "category": "علاج ارتفاع ضغط الدم وتنظيم ضربات القلب والذبحة الصدرية",
+    "price_egp": 56,
+    "alternatives": ["فيراباميل", "كونكور 5", "إندرال 10"]
+  },
+  {
+    "name_en": "Inderal 10mg",
+    "name_ar": "إندرال 10 مجم",
+    "active_ingredient": "Propranolol HCl 10mg",
+    "dosage_form": "أقراص",
+    "category": "تنظيم ضربات القلب السريعة وتخفيف الرعشة والقلق والصداع النصفي",
+    "price_egp": 36,
+    "alternatives": ["بروبرانولول 10", "كونكور 2.5"]
+  },
+  {
+    "name_en": "Marevan 5mg",
+    "name_ar": "ماريفان 5 مجم",
+    "active_ingredient": "Warfarin Sodium 5mg",
+    "dosage_form": "أقراص",
+    "category": "مضاد لتجلط الدم (سيولة الدم)",
+    "price_egp": 38,
+    "alternatives": ["وارفارين", "زاريلتو 20", "إليكويس 5"]
+  },
+  {
+    "name_en": "Xarelto 20mg",
+    "name_ar": "زاريلتو 20 مجم",
+    "active_ingredient": "Rivaroxaban 20mg",
+    "dosage_form": "أقراص مغلفة",
+    "category": "الوقاية من الجلطات الساقية والرئوية والسكتات الدماغية",
+    "price_egp": 540,
+    "alternatives": ["ريفاروسبير 20", "ريفاروكسابان 20", "إليكويس"]
+  },
+  {
+    "name_en": "Tears Guard Eye Drops",
+    "name_ar": "تيرز جارد قطرة",
+    "active_ingredient": "Hydroxypropyl Methylcellulose 0.3%",
+    "dosage_form": "قطرة مرطبة للعين",
+    "category": "بديل للدموع وعلاج جفاف العين",
+    "price_egp": 38,
+    "alternatives": ["سيستان ألترا", "ريفريش تيرز", "هاي فريش"]
+  },
+  {
+    "name_en": "Ofloxacin Eye Drops",
+    "name_ar": "أوفلوكساسين قطرة للعين",
+    "active_ingredient": "Ofloxacin 0.3%",
+    "dosage_form": "قطرة للعين",
+    "category": "مضاد حيوي لعلاج التهاب الملتحمة والقرنية البكتيري",
+    "price_egp": 32,
+    "alternatives": ["فلوكسامو قطرة", "توبريكس قطرة", "فيجاموكس"]
+  },
+  {
+    "name_en": "Betadine Gargle",
+    "name_ar": "بيتادين غرغرة للفم",
+    "active_ingredient": "Povidone-Iodine 1%",
+    "dosage_form": "محلول غرغرة ومضمضة",
+    "category": "مطهر للفم والحلق واللثة وعلاج التهاب اللوزتين",
+    "price_egp": 46,
+    "alternatives": ["ليسترين", "أوروفيكس", "تانتم أخضر"]
+  },
+  {
+    "name_en": "Tantum Verde",
+    "name_ar": "تانتم أخضر",
+    "active_ingredient": "Benzydamine HCl 0.15%",
+    "dosage_form": "بخاخ للحلق / مضمضة / أقراص استحلاب",
+    "category": "مسكن ومضاد لالتهابات الحلق واللثة والفم",
+    "price_egp": 64,
+    "alternatives": ["بي بي سي بخاخ", "ستربسلز", "بيتادين غرغرة"]
+  },
+  {
+    "name_en": "Daktacort Cream",
+    "name_ar": "كريم دكتاكورت",
+    "active_ingredient": "Miconazole Nitrate 2% + Hydrocortisone 1%",
+    "dosage_form": "كريم موضعي",
+    "category": "علاج التهابات الجلد الفطرية المصحوبة باحمرار وحكة",
+    "price_egp": 48,
+    "alternatives": ["كيناكومب", "ميكسدرم", "ترايدرم"]
+  },
+  {
+    "name_en": "Milga Advance",
+    "name_ar": "ميلجا أدفانس",
+    "active_ingredient": "Benfotiamine 300mg + Vitamin B6 100mg + Vitamin B12 250mcg",
+    "dosage_form": "أقراص مغلفة",
+    "category": "مقوي مركز للأعصاب وعلاج التهابات الأعصاب الطرفية لمرضى السكري",
+    "price_egp": 114,
+    "alternatives": ["ميلجا العادي", "نيوروتون", "ليميتلس ميلجا ماكس"]
+  }
+]
