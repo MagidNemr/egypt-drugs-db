@@ -1,0 +1,272 @@
+[
+  {
+    "name_en": "Brufen Syrup",
+    "name_ar": "بروفين شراب للأطفال",
+    "active_ingredient": "Ibuprofen 100mg/5ml",
+    "dosage_form": "شراب معلق",
+    "category": "خافض للحرارة ومسكن للأطفال",
+    "price_egp": 42,
+    "alternatives": ["ميجافين شراب", "ماركوفين شراب", "سيتال شراب"]
+  },
+  {
+    "name_en": "Cetal Syrup",
+    "name_ar": "سيتال شراب للأطفال",
+    "active_ingredient": "Paracetamol 250mg/5ml",
+    "dosage_form": "شراب / نقط للرضع",
+    "category": "خافض للحرارة ومسكن آمن للرضع والأطفال",
+    "price_egp": 26,
+    "alternatives": ["أبيمول شراب", "بارامول شراب", "تمبرا"]
+  },
+  {
+    "name_en": "Dentinox Infant Drops",
+    "name_ar": "دينتينوكس نقط للمغص",
+    "active_ingredient": "Simethicone",
+    "dosage_form": "نقط بالفم للرضع",
+    "category": "علاج المغص والانتفاخ والغازات عند الرضع",
+    "price_egp": 45,
+    "alternatives": ["سايميثيكون نقط", "بيبي ريست", "ماء غريب"]
+  },
+  {
+    "name_en": "Vidrop",
+    "name_ar": "فيدروب نقط",
+    "active_ingredient": "Cholecalciferol (Vitamin D3) 2800 IU/ml",
+    "dosage_form": "نقط بالفم",
+    "category": "فيتامين د3 لنمو العظام والأسنان عند الرضع والأطفال",
+    "price_egp": 25,
+    "alternatives": ["ديفارول إس", "أوسوفورتين", "دال 3"]
+  },
+  {
+    "name_en": "Feroglobin B12",
+    "name_ar": "فيروجلوبين ب12",
+    "active_ingredient": "Iron + Zinc + Folic Acid + Vitamin B12",
+    "dosage_form": "كبسولات / شراب",
+    "category": "علاج الأنيميا وفقر الدم ونقص الحديد",
+    "price_egp": 115,
+    "alternatives": ["هيموتون", "فيروترون", "فرافيرو 27"]
+  },
+  {
+    "name_en": "Osteocare",
+    "name_ar": "أوستيوكير",
+    "active_ingredient": "Calcium + Magnesium + Zinc + Vitamin D3",
+    "dosage_form": "أقراص / شراب",
+    "category": "مقوي للعظام والأسنان والوقاية من الهشاشة",
+    "price_egp": 110,
+    "alternatives": ["كالسيمات", "كال ماج", "ماتريكس"]
+  },
+  {
+    "name_en": "Limitless Ossofortin 10000",
+    "name_ar": "أوسوفورتين 10000",
+    "active_ingredient": "Ergocalciferol (Vitamin D2) 10000 IU",
+    "dosage_form": "أقراص مغلفة",
+    "category": "علاج نقص فيتامين د الحاد",
+    "price_egp": 96,
+    "alternatives": ["دافاليندي 10000", "بون كير", "وان ألفا"]
+  },
+  {
+    "name_en": "Neuroton",
+    "name_ar": "نيوروتون",
+    "active_ingredient": "Vitamin B1 + B2 + B6 + B12 + Folic Acid",
+    "dosage_form": "أقراص / أمبولات",
+    "category": "مقوي للأعصاب وعلاج التنميل والتهاب الأعصاب",
+    "price_egp": 72,
+    "alternatives": ["ميلجا", "نيوروفيت", "تري بي"]
+  },
+  {
+    "name_en": "C-Retard 500mg",
+    "name_ar": "سي ريتارد 500 مجم",
+    "active_ingredient": "Ascorbic Acid (Vitamin C) 500mg",
+    "dosage_form": "كبسولات ممتدة المفعول",
+    "category": "فيتامين سي لتقوية المناعة ومقاومة نزلات البرد",
+    "price_egp": 48,
+    "alternatives": ["سيفامول فوار", "فيتاسيد سي فوار", "ليميتلس سي زنك"]
+  },
+  {
+    "name_en": "Tobradex Eye Drops",
+    "name_ar": "توبراديكس قطرة للعين",
+    "active_ingredient": "Tobramycin 0.3% + Dexamethasone 0.1%",
+    "dosage_form": "قطرة للعين / مرهم",
+    "category": "مضاد حيوي ومضاد لالتهابات العين",
+    "price_egp": 68,
+    "alternatives": ["ديكساتوبرين", "توبريكس", "فلوكا"]
+  },
+  {
+    "name_en": "Systane Ultra Eye Drops",
+    "name_ar": "سيستان ألترا قطرة",
+    "active_ingredient": "Polyethylene Glycol + Propylene Glycol",
+    "dosage_form": "قطرة مرطبة للعين",
+    "category": "علاج جفاف وحرقان العين وإجهاد الشاشات",
+    "price_egp": 145,
+    "alternatives": ["تيرز جارد", "ريفريش تيرز", "هاي فريش"]
+  },
+  {
+    "name_en": "Viotic Ear Drops",
+    "name_ar": "فيوتك نقط للأذن",
+    "active_ingredient": "Flumethasone Pivalate + Clioquinol",
+    "dosage_form": "نقط للأذن",
+    "category": "علاج التهابات الأذن الخارجية والفطريات",
+    "price_egp": 32,
+    "alternatives": ["أوتوكالم", "سيبروكين", "ريمواكس"]
+  },
+  {
+    "name_en": "Ventolin Inhaler",
+    "name_ar": "فنتولين بخاخ",
+    "active_ingredient": "Salbutamol 100mcg",
+    "dosage_form": "بخاخ استنشاق / محلول فاركولين",
+    "category": "موسع للشعب الهوائية وعلاج أزمات الربو وضيق التنفس",
+    "price_egp": 78,
+    "alternatives": ["سالبوفنت", "فاركولين", "أتروفنت"]
+  },
+  {
+    "name_en": "Singulair 10mg",
+    "name_ar": "سينجولير 10 مجم",
+    "active_ingredient": "Montelukast 10mg",
+    "dosage_form": "أقراص / أقراص للمضغ",
+    "category": "الوقاية من حساسية الصدر والأنف المزمنة",
+    "price_egp": 215,
+    "alternatives": ["مونتيكال 10", "سيدوكاست 10", "كاست 10"]
+  },
+  {
+    "name_en": "Tamsulin 0.4mg",
+    "name_ar": "تامسولين 0.4 مجم",
+    "active_ingredient": "Tamsulosin HCl 0.4mg",
+    "dosage_form": "كبسولات ممتدة المفعول",
+    "category": "علاج تضخم البروستاتا الحميد وتسهيل التبول",
+    "price_egp": 135,
+    "alternatives": ["أومنيك أوكاس", "بروستافيرون", "تامسولوسين"]
+  },
+  {
+    "name_en": "Urisolvin Effervescent",
+    "name_ar": "يوريسولفين فوار",
+    "active_ingredient": "Piperazine + Colchicine + Atropine",
+    "dosage_form": "أكياس فوارة",
+    "category": "علاج النقرس وأملاح اليورات وحصوات الكلى",
+    "price_egp": 36,
+    "alternatives": ["يوريفين فوار", "يوريكول فوار", "فوار إبيماج"]
+  },
+  {
+    "name_en": "Epimag Effervescent",
+    "name_ar": "فوار إبيماج",
+    "active_ingredient": "Magnesium Citrate 2.125g",
+    "dosage_form": "أكياس فوارة",
+    "category": "علاج أملاح الأوكسالات والوقاية من حصوات الكلى",
+    "price_egp": 35,
+    "alternatives": ["بروكسيمول فوار", "رواتينكس", "كولي يورينال"]
+  },
+  {
+    "name_en": "Rowatinex",
+    "name_ar": "رواتينكس",
+    "active_ingredient": "Terpenes (Pinene + Camphene + Borneol)",
+    "dosage_form": "كبسولات رخوة",
+    "category": "المساعدة في تفتيت وطرد حصوات الكلى والحالب",
+    "price_egp": 75,
+    "alternatives": ["كيلين", "يورينكس", "بروكسيمول"]
+  },
+  {
+    "name_en": "Monuril 3g",
+    "name_ar": "مونوريل 3 جرام",
+    "active_ingredient": "Fosfomycin Trometamol 3g",
+    "dosage_form": "كيس فوار جرعة واحدة",
+    "category": "مضاد حيوي سريع لالتهاب المثانة والمسالك البولية",
+    "price_egp": 132,
+    "alternatives": ["يوفامين ريتارد", "سيبروفار 500", "تافاسين 500"]
+  },
+  {
+    "name_en": "Dalacin C 300mg",
+    "name_ar": "دالاسين سي 300 مجم",
+    "active_ingredient": "Clindamycin 300mg",
+    "dosage_form": "كبسولات",
+    "category": "مضاد حيوي لالتهابات الأسنان واللثة والعظام",
+    "price_egp": 118,
+    "alternatives": ["كليندام 300", "لينكوسين", "كليندا"]
+  },
+  {
+    "name_en": "Flagyl 250mg",
+    "name_ar": "فلاجيل 250 مجم",
+    "active_ingredient": "Metronidazole 250mg",
+    "dosage_form": "أقراص",
+    "category": "مطهر معوي وعلاج التهابات اللثة والطفيليات",
+    "price_egp": 22,
+    "alternatives": ["أمريزول 250", "دوموزول"]
+  },
+  {
+    "name_en": "H.Pylori Cure (Trioclar)",
+    "name_ar": "تريوكلار لجرثومة المعدة",
+    "active_ingredient": "Omeprazole + Clarithromycin + Tinidazole",
+    "dosage_form": "شرائط مجمعة",
+    "category": "العلاج الثلاثي للقضاء على جرثومة المعدة",
+    "price_egp": 245,
+    "alternatives": ["هيليكيور", "بيبتيك كير", "تريو إير"]
+  },
+  {
+    "name_en": "Antopral 40mg",
+    "name_ar": "أنتوبرال 40 مجم",
+    "active_ingredient": "Pantoprazole 40mg",
+    "dosage_form": "أقراص",
+    "category": "علاج ارتجاع المريء وحموضة المعدة",
+    "price_egp": 98,
+    "alternatives": ["كونترولوك 40", "زوركال 40", "بانتوزول 40"]
+  },
+  {
+    "name_en": "Lactulose Syrup",
+    "name_ar": "لاكتولوز شراب",
+    "active_ingredient": "Lactulose 67g/100ml",
+    "dosage_form": "شراب ملين",
+    "category": "علاج الإمساك المزمن والحاد بأمان",
+    "price_egp": 48,
+    "alternatives": ["دوفلاك شراب", "سيدالاك", "بيكولاكس نقط"]
+  },
+  {
+    "name_en": "Minilax",
+    "name_ar": "مينالاكس",
+    "active_ingredient": "Bisacodyl + Docusate Sodium",
+    "dosage_form": "أقراص مغلفة",
+    "category": "ملين لعلاج الإمساك",
+    "price_egp": 21,
+    "alternatives": ["بيساكوديل", "دولكولاكس", "أبيلاكسين"]
+  },
+  {
+    "name_en": "Eucarbon",
+    "name_ar": "أوكاربون",
+    "active_ingredient": "Activated Charcoal + Senna + Rhubarb",
+    "dosage_form": "أقراص",
+    "category": "علاج الانتفاخ والغازات وتنظيم الهضم",
+    "price_egp": 66,
+    "alternatives": ["ديسفلاتيل", "فلاتيديل", "سبازمو ديجستين"]
+  },
+  {
+    "name_en": "Spasmo-Digestin",
+    "name_ar": "سبازمو ديجستين",
+    "active_ingredient": "Digestive Enzymes + Dicyclomine + Simethicone",
+    "dosage_form": "أقراص",
+    "category": "مهضم ومضاد للتقلصات والانتفاخ بعد الأكل",
+    "price_egp": 54,
+    "alternatives": ["دايجستين", "زيموجين فورت", "بانكريوفلات"]
+  },
+  {
+    "name_en": "Betaserc 16mg",
+    "name_ar": "بيتاسيرك 16 مجم",
+    "active_ingredient": "Betahistine Dihydrochloride 16mg",
+    "dosage_form": "أقراص",
+    "category": "علاج الدوخة والدوار وطنين الأذن",
+    "price_egp": 148,
+    "alternatives": ["هيستوتيك 16", "فيرسيرك 16", "ستوجيرون"]
+  },
+  {
+    "name_en": "Stugeron 25mg",
+    "name_ar": "ستوجيرون 25 مجم",
+    "active_ingredient": "Cinnarizine 25mg",
+    "dosage_form": "أقراص",
+    "category": "تحسين الدورة الدموية المخية وعلاج الدوار",
+    "price_egp": 46,
+    "alternatives": ["سيناريزين 25", "سيريبرال", "بيتاسيرك"]
+  },
+  {
+    "name_en": "Trental 400mg",
+    "name_ar": "ترنتال 400 مجم",
+    "active_ingredient": "Pentoxifylline 400mg",
+    "dosage_form": "أقراص ممتدة المفعول",
+    "category": "تنشيط الدورة الدموية الطرفية وتغذية الأعصاب",
+    "price_egp": 76,
+    "alternatives": ["بنتوكسيفيللين", "أوكسيبرال", "جنسانا"]
+  }
+]
