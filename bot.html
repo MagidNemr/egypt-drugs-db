@@ -3,16 +3,18 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>المستشار الصيدلي الذكي</title>
+  <title>فهرس الدواء الذكي</title>
   <style>
-    body, html { margin: 0; padding: 0; height: 100%; background-color: #f8fafc; font-family: Tahoma, sans-serif; }
-    .loading { text-align: center; padding-top: 40vh; color: #0369a1; font-size: 18px; }
+    body, html { margin: 0; padding: 0; height: 100%; overflow: hidden; background-color: #f8fafc; }
   </style>
 </head>
 <body>
-  <div class="loading">جاري تشغيل المستشار الصيدلي الذكي...</div>
+  <script src="https://cdn.botpress.cloud/webchat/v3.7/inject.js"></script>
+<script src="https://files.bpcontent.cloud/2026/10/16/09/20261016092840-J0H8N4OV.js" defer></script>
   <script>
-    window.location.replace("https://cdn.botpress.cloud/webchat/v3.7/shareable.html?configUrl=https://files.bpcontent.cloud/2026/10/16/09/20261016092840-DMKZKWOT.json");
+    window.botpress.on("webchat:ready", () => {
+      window.botpress.open();
+    });
   </script>
 </body>
 </html>
