@@ -3,18 +3,76 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>فهرس الدواء الذكي</title>
+  <title>دليل الدواء الذكي</title>
   <style>
-    body, html { margin: 0; padding: 0; height: 100%; overflow: hidden; background-color: #f8fafc; }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 20px;
+      color: #0f172a;
+    }
+    .container {
+      background: #ffffff;
+      padding: 35px 25px;
+      border-radius: 16px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+      max-width: 480px;
+      width: 100%;
+    }
+    h1 {
+      color: #0284c7;
+      font-size: 26px;
+      margin-bottom: 12px;
+    }
+    p {
+      color: #475569;
+      font-size: 16px;
+      line-height: 1.6;
+      margin-bottom: 24px;
+    }
+    .btn {
+      background-color: #10b981;
+      color: white;
+      border: none;
+      padding: 12px 28px;
+      font-size: 16px;
+      font-weight: bold;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background-color 0.2s;
+    }
+    .btn:hover {
+      background-color: #059669;
+    }
   </style>
 </head>
 <body>
+
+  <div class="container">
+    <h1>💊 دليل الدواء الذكي</h1>
+    <p>مساعدك الذكي للبحث والاستفسار السريع عن الأدوية والمعلومات الدوائية في مصر.</p>
+    <button class="btn" onclick="window.botpress.open()">ابدأ المحادثة الآن</button>
+  </div>
+
+  <!-- أكواد تشغيل بوت Botpress -->
   <script src="https://cdn.botpress.cloud/webchat/v3.7/inject.js"></script>
-<script src="https://files.bpcontent.cloud/2026/10/16/09/20261016092840-J0H8N4OV.js" defer></script>
+  <script src="https://bpcontent.cloud" defer></script>
   <script>
     window.botpress.on("webchat:ready", () => {
       window.botpress.open();
     });
   </script>
+
 </body>
 </html>
