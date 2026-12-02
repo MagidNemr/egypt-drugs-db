@@ -3,9 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <style>body, html { margin: 0; padding: 0; height: 100%; overflow: hidden; } iframe { width: 100%; height: 100%; border: none; }</style>
+  <title>المستشار الصيدلي الذكي</title>
+  <style>
+    body, html { margin: 0; padding: 0; height: 100%; background-color: #f8fafc; font-family: Tahoma, sans-serif; }
+    .loading { text-align: center; padding-top: 40vh; color: #0369a1; font-size: 18px; }
+  </style>
 </head>
 <body>
-  <iframe src="https://botpress.cloud" allow="camera; microphone"></iframe>
+  <div class="loading">جاري تشغيل المستشار الصيدلي الذكي...</div>
+  <script>
+    window.location.replace("https://botpress.cloud");
+  </script>
 </body>
 </html>
