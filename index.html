@@ -55,6 +55,10 @@
     .btn:hover {
       background-color: #059669;
     }
+    .btn:disabled {
+      background-color: #94a3b8;
+      cursor: wait;
+    }
   </style>
 </head>
 <body>
@@ -62,16 +66,39 @@
   <div class="container">
     <h1>💊 دليل الدواء الذكي</h1>
     <p>مساعدك الذكي للبحث والاستفسار السريع عن الأدوية والمعلومات الدوائية في مصر.</p>
-    <button class="btn" onclick="window.botpress.open()">ابدأ المحادثة الآن</button>
+    <button id="startBtn" class="btn" disabled>جاري تحميل البوت...</button>
   </div>
 
   <!-- أكواد تشغيل بوت Botpress -->
   <script src="https://cdn.botpress.cloud/webchat/v3.7/inject.js"></script>
   <script src="https://bpcontent.cloud" defer></script>
+
   <script>
-    window.botpress.on("webchat:ready", () => {
-      window.botpress.open();
-    });
+    const btn = document.getElementById("startBtn");
+
+    function openChat() {
+      if (window.botpress && typeof window.botpress.open === "function") {
+        window.botpress.open();
+      } else if (window.botpressWebChat && typeof window.botpressWebChat.sendEvent === "function") {
+        window.botpressWebChat.sendEvent({ type: "show" });
+      }
+    }
+
+    // التحقق المستمر من جاهزية البوت
+    const checkReady = setInterval(() => {
+      if (window.botpress || window.botpressWebChat) {
+        btn.disabled = false;
+        btn.textContent = "ابدأ المحادثة الآن";
+        btn.onclick = openChat;
+
+        if (window.botpress && typeof window.botpress.on === "function") {
+          window.botpress.on("webchat:ready", () => {
+            openChat();
+          });
+        }
+        clearInterval(checkReady);
+      }
+    }, 500);
   </script>
 
 </body>
