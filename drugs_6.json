@@ -81,28 +81,31 @@
     "alternatives": ["Ciprobay 500mg", "Ciprocin 500mg", "Mifoxin 500mg"]
   },
   {
-    "name_en": "123 (One Two Three)",
-    "name_ar": "وان تو ثري",
-    "active_ingredient": "Paracetamol + Pseudoephedrine + Chlorpheniramine",
-    "dosage_form": "أقراص (20 قرص)",
-    "price_egp": 44.0,
-    "category": "علاج نزلات البرد والأنفلونزا",
-    "alternatives": ["Congestal", "Comtrex", "Flurest N"]
-  },
-  {
-    "name_en": "Otrivin Adult 0.1%",
+    "name_en": "Otrivin Adult",
     "name_ar": "أوتريفين نقط للأنف للكبار",
-    "active_ingredient": "Xylometazoline 0.1%",
+    "active_ingredient": "Xylometazoline",
     "dosage_form": "نقط للأنف (15 مل)",
     "price_egp": 24.0,
     "category": "مزيل لاحتقان الأنف",
     "alternatives": ["Balkis", "Afrin", "Xylomet"]
   },
   {
-    "name_en": "Bronchicum Elixir S",
+    "name_en": "Bronchicum Elixir",
     "name_ar": "برونشيكم شراب",
     "active_ingredient": "Thyme + Primrose Root Extract",
     "dosage_form": "شراب (100 مل)",
     "price_egp": 65.0,
     "category": "مهدئ للسعال وطارد للبلغم",
-    "alternatives": ["Ivypront", "Gua
+    "alternatives": ["Ivypront", "Guava", "All-Vent"]
+  },
+  {
+    "name_en": "Telfast 180mg",
+    "name_ar": "تلفاست 180 مجم",
+    "active_ingredient": "Fexofenadine 180mg",
+    "dosage_form": "أقراص (20 قرص)",
+    "price_egp": 115.0,
+    "category": "مضاد للحساسية لا يسبب النعاس",
+    "alternatives": ["Fexon 180mg", "Fastel 180mg", "Allerfen 180mg"]
+  },
+  {
+    "
