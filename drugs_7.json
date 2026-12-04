@@ -1,0 +1,12 @@
+[
+  {"name_en": "Cetal Syrup", "name_ar": "سيتال شراب للأطفال", "active_ingredient": "Paracetamol 250mg/5ml", "dosage_form": "شراب", "price_egp": 24.0, "category": "خافض للحرارة للأطفال", "alternatives": ["Paramol Syrup", "Abimol Syrup"]},
+  {"name_en": "Brufen Syrup", "name_ar": "بروفين شراب للأطفال", "active_ingredient": "Ibuprofen 100mg/5ml", "dosage_form": "شراب", "price_egp": 42.0, "category": "خافض للحرارة ومسكن للأطفال", "alternatives": ["Megafen Syrup", "Marcofen Syrup"]},
+  {"name_en": "Curam 457mg", "name_ar": "كيورام 457 شراب للأطفال", "active_ingredient": "Amoxicillin / Clavulanic Acid", "dosage_form": "شراب", "price_egp": 88.0, "category": "مضاد حيوي للأطفال", "alternatives": ["Hibiotic 457", "Augmentin 457"]},
+  {"name_en": "Fucidin Cream 20g", "name_ar": "فيوسيدين كريم 20 جم", "active_ingredient": "Fusidic Acid 2%", "dosage_form": "كريم موضعي", "price_egp": 48.0, "category": "مضاد حيوي موضعي", "alternatives": ["Fusi Cream", "Zeta Cream"]},
+  {"name_en": "Mebo Ointment 30g", "name_ar": "ميبو مرهم 30 جم", "active_ingredient": "Beta-Sitosterol", "dosage_form": "مرهم", "price_egp": 98.0, "category": "علاج الحروق والجروح", "alternatives": ["Bepanthen", "Dermazin"]},
+  {"name_en": "Voltaren Emulgel", "name_ar": "فولتارين إمولجل 50 جم", "active_ingredient": "Diclofenac Diethylamine", "dosage_form": "جل موضعي", "price_egp": 65.0, "category": "مسكن موضعي للمفاصل", "alternatives": ["Olfen Gel", "Rhumafen Gel"]},
+  {"name_en": "Ator 20mg", "name_ar": "أتور 20 مجم", "active_ingredient": "Atorvastatin 20mg", "dosage_form": "أقراص", "price_egp": 112.0, "category": "علاج الكوليسترول", "alternatives": ["Lipitor 20mg", "Lipona 20mg"]},
+  {"name_en": "Exforge 5/160mg", "name_ar": "إكسفورج 5/160 مجم", "active_ingredient": "Amlodipine + Valsartan", "dosage_form": "أقراص", "price_egp": 215.0, "category": "علاج ضغط الدم", "alternatives": ["Alkapress Plus", "Blokatens"]},
+  {"name_en": "Alphintern", "name_ar": "ألفينترن", "active_ingredient": "Chymotrypsin + Trypsin", "dosage_form": "أقراص", "price_egp": 66.0, "category": "مضاد للتورم والالتهابات", "alternatives": ["Ambezim-G", "Newbezim"]},
+  {"name_en": "Otrivin Adult", "name_ar": "أوتريفين نقط للأنف للكبار", "active_ingredient": "Xylometazoline 0.1%", "dosage_form": "نقط للأنف", "price_egp": 24.0, "category": "مزيل لاحتقان الأنف", "alternatives": ["Balkis", "Afrin"]}
+]
