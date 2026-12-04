@@ -1,0 +1,12 @@
+[
+  {"name_en": "Ketolac 10mg", "name_ar": "كيتولاك 10 مجم", "active_ingredient": "Ketorolac 10mg", "dosage_form": "أقراص", "price_egp": 46.0, "category": "مسكن قوي للآلام والأسنان", "alternatives": ["Adolor", "Fam", "Ketolac Amp"]},
+  {"name_en": "Nexium 40mg", "name_ar": "نيكسيوم 40 مجم", "active_ingredient": "Esomeprazole 40mg", "dosage_form": "أقراص", "price_egp": 210.0, "category": "علاج قرحة المعدة والارتجاع", "alternatives": ["Esoprazole 40mg", "Nexicure 40mg"]},
+  {"name_en": "Motilium 10mg", "name_ar": "موتيليوم 10 مجم", "active_ingredient": "Domperidone 10mg", "dosage_form": "أقراص", "price_egp": 65.0, "category": "تنظيم حركة المعدة ومنع القيء", "alternatives": ["Gastromotil", "Dompy", "Motinorm"]},
+  {"name_en": "Amrizole 500mg", "name_ar": "أمريزول 500 مجم", "active_ingredient": "Metronidazole 500mg", "dosage_form": "أقراص", "price_egp": 28.0, "category": "مطهر معوي ومضاد للطفيليات", "alternatives": ["Flagyl 500mg", "Dumozole 500mg"]},
+  {"name_en": "Dalacin C 600mg Amp", "name_ar": "دالاسين سي 600 أمبول", "active_ingredient": "Clindamycin 600mg", "dosage_form": "حقن", "price_egp": 75.0, "category": "مضاد حيوي قوي للالتهابات", "alternatives": ["Clindam 600mg", "Mepaclin"]},
+  {"name_en": "Ceftriaxone 1g", "name_ar": "سيفرياكسون 1 جم", "active_ingredient": "Ceftriaxone 1g", "dosage_form": "حقن", "price_egp": 68.0, "category": "مضاد حيوي واسع المجال", "alternatives": ["Rocephin 1g", "Wintriaxone 1g", "Xone 1g"]},
+  {"name_en": "Oplex-N Syrup", "name_ar": "أوبلكس إن شراب", "active_ingredient": "Oxomemazine + Guaifenesin", "dosage_form": "شراب", "price_egp": 35.0, "category": "مهدئ للسعال الجاف والبلغم", "alternatives": ["Toplexil", "Noteussil", "Sinecod"]},
+  {"name_en": "Ventolin Inhaler", "name_ar": "فنتولين بخاخ", "active_ingredient": "Salbutamol 100mcg", "dosage_form": "بخاخ استنشاق", "price_egp": 95.0, "category": "موسع للشعب الهوائية وضيق التنفس", "alternatives": ["Salbovent", "Butalin"]},
+  {"name_en": "Daflon 500mg", "name_ar": "دافلون 500 مجم", "active_ingredient": "Diosmin + Hesperidin", "dosage_form": "أقراص", "price_egp": 195.0, "category": "علاج البواسير والدوالي", "alternatives": ["Dioven 500mg", "Dafrex 500mg", "Venotonic"]},
+  {"name_en": "Betadine Antiseptic", "name_ar": "بيتادين مطهر للجروح", "active_ingredient": "Povidone Iodine 10%", "dosage_form": "محلول موضعي", "price_egp": 55.0, "category": "مطهر للجروح والجلد", "alternatives": ["Poviderm", "Iodosept"]}
+]
