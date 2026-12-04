@@ -1,0 +1,108 @@
+[
+  {
+    "name_en": "Controloc 40mg",
+    "name_ar": "كونترولوك 40 مجم",
+    "active_ingredient": "Pantoprazole 40mg",
+    "dosage_form": "أقراص (14 قرص)",
+    "price_egp": 118.0,
+    "category": "علاج حموضة المعدة والارتجاع",
+    "alternatives": ["Pantoloc 40mg", "Zurcal 40mg", "Antopral 40mg"]
+  },
+  {
+    "name_en": "Antinal 200mg",
+    "name_ar": "أنتينال 200 مجم",
+    "active_ingredient": "Nifuroxazide 200mg",
+    "dosage_form": "كبسولات (24 كبسولة)",
+    "price_egp": 42.0,
+    "category": "مطهر معوي وعلاج الإسهال",
+    "alternatives": ["Diax", "Streptoquin", "Kapect"]
+  },
+  {
+    "name_en": "Visceralgine 50mg",
+    "name_ar": "فيسرالجين 50 مجم",
+    "active_ingredient": "Tiemonium Methylsulphate 50mg",
+    "dosage_form": "أقراص (30 قرص)",
+    "price_egp": 48.0,
+    "category": "مضاد للتقلصات والمغص",
+    "alternatives": ["Spasmofree", "Buscopan", "Spasmopyralgin"]
+  },
+  {
+    "name_en": "Colona",
+    "name_ar": "كولونا",
+    "active_ingredient": "Mebeverine HCl + Sulpiride",
+    "dosage_form": "أقراص (30 قرص)",
+    "price_egp": 69.0,
+    "category": "علاج القولون العصبي",
+    "alternatives": ["Coloverin D", "Colospasmin Fort", "Gast-Reg"]
+  },
+  {
+    "name_en": "Gaviscon Advance",
+    "name_ar": "جافيسكون أدفانس",
+    "active_ingredient": "Sodium Alginate + Potassium Bicarbonate",
+    "dosage_form": "معلق للشرب (150 مل)",
+    "price_egp": 115.0,
+    "category": "علاج الحموضة وحرقان المعدة",
+    "alternatives": ["Maalox", "Mucogel", "Epicogel"]
+  },
+  {
+    "name_en": "Zithromax 500mg",
+    "name_ar": "زيثروماكس 500 مجم",
+    "active_ingredient": "Azithromycin 500mg",
+    "dosage_form": "كبسولات (3 كبسولات)",
+    "price_egp": 105.0,
+    "category": "مضاد حيوي واسع المجال",
+    "alternatives": ["Zisrocin 500mg", "Xithrone 500mg", "Azrolid 500mg"]
+  },
+  {
+    "name_en": "Tavanic 500mg",
+    "name_ar": "تافانيك 500 مجم",
+    "active_ingredient": "Levofloxacin 500mg",
+    "dosage_form": "أقراص (5 أقراص)",
+    "price_egp": 110.0,
+    "category": "مضاد حيوي للجهاز التنفسي والمسالك",
+    "alternatives": ["Levoxin 500mg", "Tavacin 500mg", "Unibiotic 500mg"]
+  },
+  {
+    "name_en": "Dalacin C 300mg",
+    "name_ar": "دالاسين سي 300 مجم",
+    "active_ingredient": "Clindamycin 300mg",
+    "dosage_form": "كبسولات (16 كبسولة)",
+    "price_egp": 112.0,
+    "category": "مضاد حيوي للأسنان والعظام",
+    "alternatives": ["Clindam 300mg", "Mepaclin 300mg"]
+  },
+  {
+    "name_en": "Ciprofar 500mg",
+    "name_ar": "سيبروفار 500 مجم",
+    "active_ingredient": "Ciprofloxacin 500mg",
+    "dosage_form": "أقراص (10 أقراص)",
+    "price_egp": 54.0,
+    "category": "مضاد حيوي للمسالك البولية",
+    "alternatives": ["Ciprobay 500mg", "Ciprocin 500mg", "Mifoxin 500mg"]
+  },
+  {
+    "name_en": "123 (One Two Three)",
+    "name_ar": "وان تو ثري",
+    "active_ingredient": "Paracetamol + Pseudoephedrine + Chlorpheniramine",
+    "dosage_form": "أقراص (20 قرص)",
+    "price_egp": 44.0,
+    "category": "علاج نزلات البرد والأنفلونزا",
+    "alternatives": ["Congestal", "Comtrex", "Flurest N"]
+  },
+  {
+    "name_en": "Otrivin Adult 0.1%",
+    "name_ar": "أوتريفين نقط للأنف للكبار",
+    "active_ingredient": "Xylometazoline 0.1%",
+    "dosage_form": "نقط للأنف (15 مل)",
+    "price_egp": 24.0,
+    "category": "مزيل لاحتقان الأنف",
+    "alternatives": ["Balkis", "Afrin", "Xylomet"]
+  },
+  {
+    "name_en": "Bronchicum Elixir S",
+    "name_ar": "برونشيكم شراب",
+    "active_ingredient": "Thyme + Primrose Root Extract",
+    "dosage_form": "شراب (100 مل)",
+    "price_egp": 65.0,
+    "category": "مهدئ للسعال وطارد للبلغم",
+    "alternatives": ["Ivypront", "Gua
